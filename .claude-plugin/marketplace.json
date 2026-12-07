@@ -22,7 +22,14 @@
       "repository": "https://github.com/woutersf/claude-skill-mockup-project",
       "license": "MIT",
       "category": "design",
-      "tags": ["mockup", "prototype", "demo", "tailwind", "design", "dropsolid"]
+      "tags": [
+        "mockup",
+        "prototype",
+        "demo",
+        "tailwind",
+        "design",
+        "dropsolid"
+      ]
     },
     {
       "name": "no-emdashes",
@@ -40,7 +47,57 @@
       "repository": "https://github.com/woutersf/claude-skill-no-emdashes",
       "license": "MIT",
       "category": "writing",
-      "tags": ["writing", "style", "hooks", "em-dash"]
+      "tags": [
+        "writing",
+        "style",
+        "hooks",
+        "em-dash"
+      ]
+    },
+    {
+      "name": "history",
+      "displayName": "Session History Search",
+      "description": "Search the raw log of all past Claude Code sessions via MCP (needs the claude-history binary).",
+      "source": {
+        "source": "github",
+        "repo": "woutersf/claude-skill-history"
+      },
+      "author": {
+        "name": "Frederik Wouters",
+        "email": "frederik.wouters@dropsolid.com"
+      },
+      "homepage": "https://github.com/woutersf/claude-skill-history",
+      "repository": "https://github.com/woutersf/claude-skill-history",
+      "license": "MIT",
+      "category": "productivity",
+      "tags": [
+        "memory",
+        "search",
+        "mcp",
+        "history"
+      ]
+    },
+    {
+      "name": "history-hooks",
+      "displayName": "Session History Hooks",
+      "description": "Hooks that queue every prompt and reply for the claude-history index with zero latency.",
+      "source": {
+        "source": "github",
+        "repo": "woutersf/claude-skill-history-hooks"
+      },
+      "author": {
+        "name": "Frederik Wouters",
+        "email": "frederik.wouters@dropsolid.com"
+      },
+      "homepage": "https://github.com/woutersf/claude-skill-history-hooks",
+      "repository": "https://github.com/woutersf/claude-skill-history-hooks",
+      "license": "MIT",
+      "category": "productivity",
+      "tags": [
+        "memory",
+        "hooks",
+        "history"
+      ]
     }
   ]
 }
